@@ -28,7 +28,7 @@ const LANGFLOW_CONFIG = {
   // Contoh Vercel proxy   : "/api/chat"
   apiUrl: "/api/chat",                    // ← KOSONGKAN jika belum ada endpoint (akan pakai fallback)
   flowId: "ac7fb1ce-2e7b-4dd6-b204-5d58148ab31d",                    // Flow ID dari Langflow
-  langflowId: "",  
+  langflowId: "",
 
   // Header – API Key jangan ditaruh di sini untuk produksi!
   // Gunakan environment variable di backend/serverless function.
@@ -47,35 +47,35 @@ const LANGFLOW_CONFIG = {
 const FALLBACK_RESPONSES = [
   {
     keywords: ["harga", "biaya", "berapa", "price", "cost"],
-    response: "Partify memiliki 3 paket:\n\n🎈 **Basic Party** – Rp500.000\nDekorasi sederhana, banner, balon, cake table.\n\n🎉 **Sweet Party** – Rp1.000.000 ⭐ Popular!\nDekorasi premium, backdrop, kue ultah, catering dasar, koordinator.\n\n👑 **Luxury Party** – Rp2.000.000\nDekorasi custom, kue premium, catering lengkap, hiburan, fotografer profesional.\n\nMau tahu lebih detail paket mana yang cocok untukmu?"
+    response: "Partify memiliki 3 paket:\n\n**Basic Party** – Rp500.000\nDekorasi sederhana, banner, balon, cake table.\n\n**Sweet Party** – Rp1.000.000 (Popular!)\nDekorasi premium, backdrop, kue ultah, catering dasar, koordinator.\n\n**Luxury Party** – Rp2.000.000\nDekorasi custom, kue premium, catering lengkap, hiburan, fotografer profesional.\n\nMau tahu lebih detail paket mana yang cocok untukmu?"
   },
   {
     keywords: ["rekomen", "cocok", "suggest", "paket apa", "pilih"],
-    response: "Rekomendasi paket Partify berdasarkan budget:\n\n💰 Budget < Rp750.000 → **Basic Party** (Rp500.000)\n💰 Budget Rp750k–1,5jt → **Sweet Party** (Rp1.000.000)\n💰 Budget > Rp1.500.000 → **Luxury Party** (Rp2.000.000)\n\nBerapa budget yang kamu siapkan? Aku bisa rekomendasikan yang paling sesuai! 😊"
+    response: "Rekomendasi paket Partify berdasarkan budget:\n\nBudget di bawah Rp750.000 → **Basic Party** (Rp500.000)\nBudget Rp750.000–1.500.000 → **Sweet Party** (Rp1.000.000)\nBudget di atas Rp1.500.000 → **Luxury Party** (Rp2.000.000)\n\nBerapa budget yang kamu siapkan? Aku bisa rekomendasikan yang paling sesuai!"
   },
   {
     keywords: ["tema", "theme", "konsep", "dekorasi"],
-    response: "Beberapa tema ulang tahun populer di Partify:\n\n🦄 Unicorn / Rainbow – cocok untuk anak perempuan usia 3–8 tahun\n👸 Princess / Barbie – klasik dan selalu disukai\n🚀 Astronaut / Galaxy – untuk anak laki-laki yang suka petualangan\n🌸 Garden / Pastel – elegan untuk remaja dan dewasa\n🦸 Superhero – seru untuk anak laki-laki usia 5–10 tahun\n🎵 Music / Neon – kekinian untuk sweet seventeen\n\nAda tema spesifik yang kamu inginkan?"
+    response: "Beberapa tema ulang tahun populer di Partify:\n\nUnicorn / Rainbow – cocok untuk anak usia 3–8 tahun\nPrincess – klasik dan selalu disukai\nAstronaut / Galaxy – untuk yang suka petualangan\nGarden / Pastel – elegan untuk remaja dan dewasa\nSuperhero – seru untuk anak usia 5–10 tahun\nMusic / Neon – kekinian untuk sweet seventeen\n\nAda tema spesifik yang kamu inginkan?"
   },
   {
     keywords: ["anak", "5 tahun", "6 tahun", "7 tahun", "kids", "perempuan", "laki"],
-    response: "Untuk ulang tahun anak-anak, aku sarankan:\n\n🎠 Paket **Sweet Party** sangat cocok! Sudah termasuk dekorasi premium, kue, dan koordinator.\n\nTema yang hits untuk anak perempuan: Unicorn, Princess, Garden Party.\nTema untuk anak laki-laki: Superhero, Dinosaur, Astronaut.\n\nMau aku bantu perkirakan biaya totalnya? 🎂"
+    response: "Untuk ulang tahun anak-anak, aku sarankan:\n\nPaket **Sweet Party** sangat cocok! Sudah termasuk dekorasi premium, kue, dan koordinator.\n\nTema yang hits untuk anak perempuan: Unicorn, Princess, Garden Party.\nTema untuk anak laki-laki: Superhero, Dinosaur, Astronaut.\n\nMau aku bantu perkirakan biaya totalnya?"
   },
   {
     keywords: ["layanan", "service", "fasilitas", "apa saja", "include"],
-    response: "Layanan lengkap Partify meliputi:\n\n🎈 Birthday Decoration – dekorasi bertema\n🎨 Theme & Concept Planning – konsultasi konsep\n🍽️ Catering – makanan dan minuman untuk tamu\n🎂 Birthday Cake – kue custom sesuai tema\n🎪 Entertainment – MC, games, photo booth\n📸 Photography & Videography – dokumentasi profesional\n📋 Event Coordinator – koordinasi penuh hari H\n🏠 Venue Arrangement – layout dan setting lokasi\n\nLayanan bisa dikombinasikan sebagai add-on di paket mana pun!"
+    response: "Layanan lengkap Partify meliputi:\n\nBirthday Decoration – dekorasi bertema\nTheme & Concept Planning – konsultasi konsep\nCatering – makanan dan minuman untuk tamu\nBirthday Cake – kue custom sesuai tema\nEntertainment – MC, games, photo booth\nPhotography & Videography – dokumentasi profesional\nEvent Coordinator – koordinasi penuh hari H\nVenue Arrangement – layout dan setting lokasi\n\nLayanan bisa dikombinasikan sebagai add-on di paket mana pun!"
   },
   {
     keywords: ["booking", "pesan", "daftar", "cara", "how to"],
-    response: "Cara booking di Partify sangat mudah! 🎉\n\n1️⃣ Buka halaman **Booking** di menu atas\n2️⃣ Isi data pribadi dan detail acara\n3️⃣ Pilih paket (Basic / Sweet / Luxury)\n4️⃣ Tambahkan layanan ekstra jika diinginkan\n5️⃣ Klik **Konfirmasi Booking**\n\nSetelah submit, kamu akan dapat Booking ID dan tim kami akan menghubungimu dalam 1×24 jam untuk konfirmasi detail! 📱"
+    response: "Cara booking di Partify sangat mudah!\n\n1. Buka halaman **Booking** di menu atas\n2. Isi data pribadi dan detail acara\n3. Pilih paket (Basic / Sweet / Luxury)\n4. Tambahkan layanan ekstra jika diinginkan\n5. Klik **Konfirmasi Booking**\n\nSetelah submit, kamu akan dapat Booking ID dan tim kami akan menghubungimu dalam 1×24 jam untuk konfirmasi detail!"
   },
   {
     keywords: ["50 tamu", "100 tamu", "banyak tamu", "kapasitas", "tamu"],
-    response: "Untuk acara dengan 50 tamu atau lebih, aku merekomendasikan:\n\n👑 **Luxury Party** (Rp2.000.000) dengan add-on **Extra Catering** (+Rp300.000).\n\nTotal estimasi ~Rp2.300.000 untuk pengalaman pesta premium dengan catering penuh, dokumentasi foto, dan entertainment.\n\nMau aku bantu kalkulasi lebih detail? 😊"
+    response: "Untuk acara dengan 50 tamu atau lebih, aku merekomendasikan:\n\n**Luxury Party** (Rp2.000.000) dengan add-on **Extra Catering** (+Rp300.000).\n\nTotal estimasi sekitar Rp2.300.000 untuk pengalaman pesta premium dengan catering penuh, dokumentasi foto, dan entertainment.\n\nMau aku bantu kalkulasi lebih detail?"
   },
   {
     keywords: ["17", "seventeen", "sweet seventeen", "sweet 17", "dewasa", "remaja"],
-    response: "Untuk sweet seventeen atau ulang tahun remaja/dewasa, kami sarankan:\n\n🌸 **Sweet Party** atau **Luxury Party** dengan tema:\n• Garden Party (elegan dan Instagramable)\n• Neon / Music (kekinian dan seru)\n• Hollywood / Red Carpet\n• Vintage Floral\n\nTambahkan Photography (+Rp300.000) untuk kenangan yang tak terlupakan! 📸"
+    response: "Untuk sweet seventeen atau ulang tahun remaja/dewasa, kami sarankan:\n\n**Sweet Party** atau **Luxury Party** dengan tema:\nGarden Party (elegan dan Instagramable)\nNeon / Music (kekinian dan seru)\nHollywood / Red Carpet\nVintage Floral\n\nTambahkan Photography (+Rp300.000) untuk kenangan yang tak terlupakan!"
   },
 ];
 
@@ -93,6 +93,11 @@ const chatbotInput    = document.getElementById("chatbotInput");
 const chatbotSend     = document.getElementById("chatbotSend");
 const chatBadge       = document.getElementById("chatBadge");
 const quickPromptsArea = document.getElementById("quickPromptsArea");
+
+/* ===== SVG AVATARS (konsisten, profesional) ===== */
+const AVATAR_BOT  = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>';
+const AVATAR_USER = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>';
+const ICON_ALERT  = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>';
 
 /* ===== OPEN / CLOSE CHATBOT ===== */
 if (chatbotTrigger && chatbotWindow) {
@@ -126,7 +131,7 @@ function addWelcomeMessage() {
   const welcome = document.createElement("div");
   welcome.className = "chat-welcome";
   welcome.innerHTML = `
-    <strong>🎉 Hi! I'm Partify AI</strong>
+    <strong>Hi! I'm Partify AI</strong>
     Need help planning your birthday party? Ask me about our packages, themes, decoration, or budget — I'm happy to help!
   `;
   if (chatbotMessages) chatbotMessages.appendChild(welcome);
@@ -149,7 +154,7 @@ function addMessage(text, role) {
   const wrapper = document.createElement("div");
   wrapper.className = `chat-message ${role}`;
 
-  const avatarIcon = role === "user" ? "👤" : "🎊";
+  const avatarIcon = role === "user" ? AVATAR_USER : AVATAR_BOT;
   const time = getTimestamp();
 
   // Konversi **bold** ke <strong>
@@ -186,7 +191,7 @@ function showTypingIndicator() {
   const typing = document.createElement("div");
   typing.className = "typing-indicator";
   typing.innerHTML = `
-    <div class="msg-avatar" aria-hidden="true">🎊</div>
+    <div class="msg-avatar" aria-hidden="true">${AVATAR_BOT}</div>
     <div class="typing-bubble">
       <div class="typing-dot"></div>
       <div class="typing-dot"></div>
@@ -207,7 +212,7 @@ function addErrorMessage(message) {
   const errDiv = document.createElement("div");
   errDiv.className = "chat-error";
   errDiv.innerHTML = `
-    <span>⚠️ ${message}</span>
+    <span class="chat-error-text">${ICON_ALERT}<span>${message}</span></span>
     <button class="chat-error-retry" onclick="retryLastMessage()">Coba Lagi</button>
   `;
   chatbotMessages.appendChild(errDiv);
@@ -238,7 +243,7 @@ function getFallbackResponse(userMessage) {
   }
 
   // Default response jika tidak ada yang cocok
-  return "Halo! Saya Partify AI, asisten perencanaan pesta ulang tahun. 🎉\n\nSaya bisa membantu Anda dengan:\n• Rekomendasi paket sesuai budget\n• Ide tema dan dekorasi\n• Informasi layanan Partify\n• Cara melakukan booking\n\nSilakan tanyakan apa saja tentang pesta ulang tahun!";
+  return "Halo! Saya Partify AI, asisten perencanaan pesta ulang tahun.\n\nSaya bisa membantu Anda dengan:\nRekomendasi paket sesuai budget\nIde tema dan dekorasi\nInformasi layanan Partify\nCara melakukan booking\n\nSilakan tanyakan apa saja tentang pesta ulang tahun!";
 }
 
 /* ===== SEND MESSAGE ===== */
@@ -287,6 +292,7 @@ async function sendMessage(userText) {
         data?.outputs?.[0]?.outputs?.[0]?.results?.message?.text ||
         data?.result ||
         data?.output ||
+        data?.reply ||
         "Maaf, saya tidak bisa memproses pesan ini saat ini.";
 
     } else {

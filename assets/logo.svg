@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- P body — rounded letter P, navy -->
+  <path d="
+    M 48 168
+    L 48 48
+    Q 48 32 64 32
+    L 112 32
+    Q 152 32 168 56
+    Q 180 72 180 92
+    Q 180 116 164 130
+    Q 148 144 112 144
+    L 90 144
+    L 90 168
+    Q 90 176 80 176
+    L 56 176
+    Q 48 176 48 168
+    Z"
+    fill="#263449" />
+
+  <!-- P counter / bowl hole — ivory -->
+  <path d="
+    M 90 68
+    L 108 68
+    Q 136 68 142 84
+    Q 146 92 144 102
+    Q 142 116 128 120
+    Q 118 124 104 124
+    L 90 124
+    Z"
+    fill="#F0EFEA" />
+
+  <!-- Swoosh — teal ribbon going from centre-left, looping under and to the left -->
+  <!-- Bottom ribbon layer (darker teal edge) -->
+  <path d="
+    M 72 108
+    C 56 116, 28 128, 16 148
+    C 22 148, 36 142, 52 134
+    C 62 160, 74 174, 76 176
+    C 70 158, 62 136, 68 120
+    Z"
+    fill="#6B9B95" />
+  <!-- Top ribbon layer (ivory/light teal highlight) -->
+  <path d="
+    M 76 100
+    C 60 102, 32 110, 16 128
+    C 26 120, 50 112, 68 112
+    C 60 130, 60 150, 64 162
+    C 62 142, 66 118, 76 108
+    Z"
+    fill="#D6E4E2" />
+
+  <!-- Star sparkle — beige, 4-point, top-right -->
+  <path d="
+    M 164 28
+    L 168 44
+    L 184 48
+    L 168 52
+    L 164 68
+    L 160 52
+    L 144 48
+    L 160 44
+    Z"
+    fill="#C4A662" />
+</svg>

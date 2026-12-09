@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – Partify</title>
+  <meta name="description" content="Hubungi Partify untuk konsultasi gratis dan wujudkan pesta ulang tahun impian Anda. Tim kami siap membantu!" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+</head>
+<body>
+
+<!-- ============================= NAVBAR ============================= -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo" aria-label="Partify Home">
+        <img src="assets/Logo partify.svg" alt="Partify" class="partify-logo-img" />
+        Partify
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-primary btn-sm">
+          Book Your Party
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="packages.html">Packages</a>
+      <a href="booking.html">Booking</a>
+      <a href="about.html">About Us</a>
+      <a href="booking.html" class="btn btn-primary">Book Your Party</a>
+    </nav>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============================= PAGE HEADER ============================= -->
+<section class="page-header" aria-labelledby="pageTitle">
+  <div class="container">
+    <div class="page-header-content fade-in-up">
+      <span class="section-tag">Contact Us</span>
+      <h1 class="page-title" id="pageTitle">Let's Plan Your Perfect Party Together</h1>
+      <p class="page-subtitle">Punya pertanyaan atau siap untuk mulai merencanakan? Tim Partify siap membantu Anda. Hubungi kami sekarang!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT SECTION ============================= -->
+<section class="section" aria-labelledby="contactHeading">
+  <div class="container">
+    <div class="contact-layout">
+      
+      <!-- Contact Form -->
+      <div class="contact-form-wrapper">
+        <h2 id="contactHeading">Send Us a Message</h2>
+        <p style="color:var(--color-text-light); margin-bottom:2rem;">Isi form di bawah dan kami akan segera menghubungi Anda dalam 1x24 jam.</p>
+        
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Nama Lengkap <span class="required">*</span></label>
+              <input 
+                type="text" 
+                id="contactName" 
+                name="name" 
+                class="form-input" 
+                placeholder="Masukkan nama Anda"
+                required 
+              />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="contactEmail">Email <span class="required">*</span></label>
+              <input 
+                type="email" 
+                id="contactEmail" 
+                name="email" 
+                class="form-input" 
+                placeholder="nama@email.com"
+                required 
+              />
+              <span class="form-error" id="emailError"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactPhone">Nomor Telepon <span class="required">*</span></label>
+              <input 
+                type="tel" 
+                id="contactPhone" 
+                name="phone" 
+                class="form-input" 
+                placeholder="+62 812-3456-7890"
+                required 
+              />
+              <span class="form-error" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subjek</label>
+              <select id="contactSubject" name="subject" class="form-input">
+                <option value="">Pilih Subjek</option>
+                <option value="general">Pertanyaan Umum</option>
+                <option value="booking">Booking & Reservasi</option>
+                <option value="pricing">Harga & Paket</option>
+                <option value="custom">Custom Request</option>
+                <option value="feedback">Feedback & Testimoni</option>
+                <option value="other">Lainnya</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Pesan Anda <span class="required">*</span></label>
+            <textarea 
+              id="contactMessage" 
+              name="message" 
+              class="form-input" 
+              rows="6" 
+              placeholder="Ceritakan tentang acara yang ingin Anda selenggarakan..."
+              required
+            ></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="contactConsent" name="consent" required />
+              <span>Saya setuju untuk dihubungi oleh tim Partify terkait pesan ini. <span class="required">*</span></span>
+            </label>
+            <span class="form-error" id="consentError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            Kirim Pesan
+          </button>
+        </form>
+
+        <!-- Success Message -->
+        <div class="form-success" id="contactSuccess" style="display:none;">
+          <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--color-success);"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3>Pesan Terkirim!</h3>
+          <p>Terima kasih telah menghubungi Partify. Tim kami akan segera merespon pesan Anda dalam 1x24 jam.</p>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info-wrapper">
+        <div class="contact-info-card">
+          <h3>Get in Touch</h3>
+          <p style="color:var(--color-text-light); margin-bottom:2rem;">Hubungi kami melalui berbagai channel yang tersedia. Kami siap membantu Anda!</p>
+          
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Office Address</h4>
+                <p>Jl. Pesta Bahagia No. 1<br/>Jakarta Selatan, 12345</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Phone Number</h4>
+                <p>+62 812-3456-7890<br/>+62 821-9876-5432</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <h4>Email Address</h4>
+                <p>hello@partify.id<br/>info@partify.id</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4>Office Hours</h4>
+                <p>Senin – Jumat: 09.00 – 18.00<br/>Sabtu: 09.00 – 15.00<br/>Minggu: Libur</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                Instagram
+              </a>
+              <a href="#" aria-label="Facebook" class="social-link">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                Facebook
+              </a>
+              <a href="#" aria-label="WhatsApp" class="social-link">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                WhatsApp
+              </a>
+              <a href="#" aria-label="TikTok" class="social-link">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                TikTok
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= MAP SECTION ============================= -->
+<section class="section" style="background:var(--color-bg-soft);padding:0;" aria-label="Location map">
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.8195613!3d-6.1751171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5390917b759%3A0x6b45e67356080477!2sBunaran%2C%20Jakarta!5e0!3m2!1sen!2sid!4v1234567890"
+      width="100%" 
+      height="450" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Partify Office Location"
+    ></iframe>
+  </div>
+</section>
+
+<!-- ============================= FAQ SECTION ============================= -->
+<section class="section" aria-labelledby="faqHeading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title" id="faqHeading">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Pertanyaan yang sering diajukan oleh klien kami.</p>
+    </div>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Berapa lama waktu yang dibutuhkan untuk persiapan pesta?</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Idealnya, booking dilakukan minimal 2-4 minggu sebelum acara untuk persiapan optimal. Namun, kami juga melayani urgent booking dengan notice minimal 1 minggu (tergantung ketersediaan).</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Apakah ada biaya konsultasi?</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Tidak! Konsultasi awal dan diskusi konsep acara sepenuhnya GRATIS. Kami akan membantu Anda merancang konsep yang sesuai budget dan keinginan tanpa biaya di awal.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Apakah bisa custom paket sesuai kebutuhan?</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Tentu saja! Semua paket kami bersifat fleksibel dan dapat disesuaikan dengan kebutuhan Anda. Mix & match layanan dari berbagai paket juga dimungkinkan.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Area mana saja yang dilayani?</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Kami melayani seluruh area Jakarta, Bogor, Depok, Tangerang, dan Bekasi (Jabodetabek). Untuk area luar Jabodetabek, silakan hubungi kami untuk diskusi lebih lanjut.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Bagaimana sistem pembayaran?</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Pembayaran dilakukan dengan sistem DP 50% saat booking konfirmasi, dan pelunasan 50% maksimal H-3 sebelum acara. Kami menerima transfer bank, e-wallet, dan credit card.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Apakah ada garansi jika terjadi kendala?</span>
+          <svg class="icon faq-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Kami memiliki SOP ketat dan backup plan untuk setiap kemungkinan. Jika ada kendala di luar kontrol (force majeure), kami akan reschedule tanpa biaya tambahan atau refund sesuai kesepakatan.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top:3rem;">
+      <p style="color:var(--color-text-light);margin-bottom:1rem;">Masih ada pertanyaan lain?</p>
+      <a href="#contactHeading" class="btn btn-secondary">Hubungi Kami Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CTA ============================= -->
+<section class="cta-section" aria-labelledby="ctaHeading">
+  <div class="container" style="position:relative;z-index:1;">
+    <h2 id="ctaHeading">Ready to Create Your Dream Birthday?</h2>
+    <p>Jangan ragu untuk menghubungi kami. Tim Partify siap membantu mewujudkan pesta impian Anda.</p>
+    <div class="cta-actions">
+      <a href="booking.html" class="btn btn-white btn-lg">Start Planning Now</a>
+      <a href="packages.html" class="btn btn-outline-white btn-lg">View Packages</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="assets/Logo partify.svg" alt="Partify" class="partify-logo-img partify-logo-footer-img" />
+          Partify
+        </div>
+        <p class="footer-desc">Event Organizer khusus ulang tahun. Kami wujudkan setiap momen perayaan menjadi kenangan indah yang tak terlupakan.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Birthday Decoration</a></li>
+          <li><a href="services.html">Catering</a></li>
+          <li><a href="services.html">Entertainment</a></li>
+          <li><a href="services.html">Photography</a></li>
+          <li><a href="services.html">Event Coordinator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact">
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Jl. Pesta Bahagia No. 1, Jakarta
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +62 812-3456-7890
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            hello@partify.id
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Senin–Sabtu, 09.00–18.00
+          </span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Partify. All rights reserved.</p>
+      <p>Made with care for every birthday celebration</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================= AI CHATBOT ============================= -->
+<!-- Trigger Button -->
+<button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Party Assistant" aria-expanded="false">
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+  <span class="trigger-tooltip">Partify AI</span>
+  <span class="trigger-badge" id="chatBadge" aria-hidden="true">1</span>
+</button>
+
+<!-- Chat Window -->
+<div class="chatbot-window" id="chatbotWindow" role="dialog" aria-modal="true" aria-label="Partify AI Party Assistant">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+    </div>
+    <div class="chatbot-header-info">
+      <h4>Partify AI Party Assistant</h4>
+      <div class="chatbot-status">
+        <span class="status-dot"></span>
+        <span>Online – siap membantu!</span>
+      </div>
+    </div>
+    <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+
+  <div class="chatbot-messages" id="chatbotMessages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+  <div class="quick-prompts" id="quickPromptsArea">
+    <button class="quick-prompt-btn" data-prompt="Rekomendasikan paket untuk saya">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.73Z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg>
+      Recommend a package
+    </button>
+    <button class="quick-prompt-btn" data-prompt="Berikan ide tema ulang tahun">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C17.5 2 22 6.5 22 12s-4.5 10-10 10c-9.1 0-10-6.5-10-10 0-3.3 2.2-6.5 4.9-7.9C8.4 3.4 10 2 12 2Z"/></svg>
+      Birthday theme ideas
+    </button>
+    <button class="quick-prompt-btn" data-prompt="Hitung estimasi biaya saya">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+      Calculate my budget
+    </button>
+    <button class="quick-prompt-btn" data-prompt="Apa saja layanan yang tersedia di Partify?">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+      What services do you offer?
+    </button>
+  </div>
+
+  <div class="chatbot-input-area">
+    <textarea
+      class="chatbot-input"
+      id="chatbotInput"
+      placeholder="Ketik pesan Anda..."
+      rows="1"
+      aria-label="Message input"
+    ></textarea>
+    <button class="chatbot-send" id="chatbotSend" aria-label="Send message" disabled>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+    </button>
+  </div>
+  <div class="chatbot-footer">Powered by <a href="#" target="_blank" rel="noopener">Langflow AI</a></div>
+</div>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

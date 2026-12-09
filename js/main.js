@@ -3,6 +3,23 @@
    Global JavaScript: Navbar, Smooth Scroll, Dynamic Content
    ============================================================ */
 
+/* ===== UTILITY: Inline SVG Icons (Lucide-style, konsisten) ===== */
+const PARTIFY_ICONS = {
+  check: '<path d="M20 6 9 17l-5-5"/>',
+  arrow: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+  alert: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
+  gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>',
+};
+/**
+ * Membuat inline SVG ikon dengan gaya konsisten.
+ * @param {string} name - Kunci ikon (check, arrow, alert, gift)
+ * @param {string} [cls] - Class tambahan
+ * @returns {string} markup SVG
+ */
+function svgIcon(name, cls) {
+  return `<svg class="icon${cls ? " " + cls : ""}" viewBox="0 0 24 24" aria-hidden="true">${PARTIFY_ICONS[name] || ""}</svg>`;
+}
+
 /* ===== UTILITY: Format Rupiah ===== */
 /**
  * Mengubah angka menjadi format mata uang Rupiah.
@@ -108,24 +125,25 @@ async function loadServicesPreview() {
   try {
     const services = await fetchJSON("services.json");
 
-    // Hanya tampilkan 6 layanan pertama di homepage
-    const preview = services.slice(0, 6);
+    // Hanya tampilkan 9 layanan pertama di homepage (3 baris grid)
+    const preview = services.slice(0, 9);
 
     grid.innerHTML = preview.map(service => `
       <div class="service-card">
         <div class="service-card-img-wrap">
-          <img src="${service.image}" alt="${service.name}" class="service-card-img" loading="lazy" />
+          <img src="${service.image}" alt="${service.name}" class="service-card-img" loading="lazy"
+               onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80';" />
         </div>
         <h4>${service.name}</h4>
         <p>${service.description}</p>
-        <a href="services.html" class="btn btn-secondary btn-sm">Learn More →</a>
+        <a href="services.html" class="btn btn-secondary btn-sm">Learn More ${svgIcon("arrow")}</a>
       </div>
     `).join("");
 
   } catch (error) {
     console.error("Error loading services:", error);
     grid.innerHTML = `<div class="error-state" style="grid-column:1/-1;">
-      ⚠️ Gagal memuat layanan. <button onclick="loadServicesPreview()" style="color:var(--color-primary-dark);font-weight:600;background:none;border:none;cursor:pointer;">Coba lagi</button>
+      ${svgIcon("alert")} Gagal memuat layanan. <button onclick="loadServicesPreview()">Coba lagi</button>
     </div>`;
   }
 }
@@ -140,7 +158,7 @@ async function loadPackagesPreview() {
 
     grid.innerHTML = packages.map(pkg => `
       <div class="package-card ${pkg.badge === 'Popular' ? 'featured' : ''}">
-        ${pkg.badge ? `<span class="package-badge"><span class="badge badge-popular">${pkg.badge} ⭐</span></span>` : ""}
+        ${pkg.badge ? `<span class="package-badge"><span class="badge badge-popular">${pkg.badge}</span></span>` : ""}
         <h3>${pkg.name}</h3>
         <div class="package-price">${formatRupiah(pkg.price)}</div>
         <p class="package-price-label">/ event</p>
@@ -150,7 +168,7 @@ async function loadPackagesPreview() {
         </ul>
         <div class="package-actions">
           <a href="packages.html" class="btn btn-secondary btn-sm btn-block">View Details</a>
-          <a href="booking.html?package=${pkg.slug}" class="btn btn-primary btn-sm btn-block">Book This Package 🎉</a>
+          <a href="booking.html?package=${pkg.slug}" class="btn btn-primary btn-sm btn-block">Book This Package</a>
         </div>
       </div>
     `).join("");
@@ -158,7 +176,7 @@ async function loadPackagesPreview() {
   } catch (error) {
     console.error("Error loading packages:", error);
     grid.innerHTML = `<div class="error-state" style="grid-column:1/-1;">
-      ⚠️ Gagal memuat paket. <button onclick="loadPackagesPreview()" style="color:var(--color-primary-dark);font-weight:600;background:none;border:none;cursor:pointer;">Coba lagi</button>
+      ${svgIcon("alert")} Gagal memuat paket. <button onclick="loadPackagesPreview()">Coba lagi</button>
     </div>`;
   }
 }
@@ -171,9 +189,18 @@ async function loadTestimonials() {
   try {
     const testimonials = await fetchJSON("testimonials.json");
 
-    // Render bintang sesuai rating
+    // Render bintang sesuai rating (SVG, konsisten & profesional)
     function renderStars(rating) {
-      return "★".repeat(rating) + "☆".repeat(5 - rating);
+      const starPath = '<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>';
+      let out = "";
+      for (let i = 1; i <= 5; i++) {
+        if (i <= rating) {
+          out += `<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:var(--color-gold);">${starPath}</svg>`;
+        } else {
+          out += `<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:var(--color-gold);stroke-width:1.5;">${starPath}</svg>`;
+        }
+      }
+      return out;
     }
 
     // Ambil inisial dari nama untuk avatar
@@ -198,7 +225,7 @@ async function loadTestimonials() {
   } catch (error) {
     console.error("Error loading testimonials:", error);
     grid.innerHTML = `<div class="error-state" style="grid-column:1/-1;">
-      ⚠️ Gagal memuat testimoni.
+      ${svgIcon("alert")} Gagal memuat testimoni.
     </div>`;
   }
 }

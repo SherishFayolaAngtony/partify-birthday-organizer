@@ -16,11 +16,11 @@ const addOnPrices    = {      // Harga add-on (duplikat dari HTML untuk JS calcu
   custom_cake:      350000,
 };
 const addOnLabels = {
-  extra_decoration: "🎈 Extra Decoration",
-  extra_catering:   "🍽️ Extra Catering",
-  photography:      "📸 Photography",
-  entertainment:    "🎪 Entertainment",
-  custom_cake:      "🎂 Custom Birthday Cake",
+  extra_decoration: "Extra Decoration",
+  extra_catering:   "Extra Catering",
+  photography:      "Photography",
+  entertainment:    "Entertainment",
+  custom_cake:      "Custom Birthday Cake",
 };
 
 /* ===== LOAD PACKAGES KE FORM ===== */
@@ -79,7 +79,7 @@ async function loadBookingPackages() {
   } catch (error) {
     console.error("Error loading booking packages:", error);
     grid.innerHTML = `<div class="error-state" style="grid-column:1/-1;">
-      ⚠️ Gagal memuat paket. <button onclick="loadBookingPackages()" style="color:var(--color-primary-dark);font-weight:600;background:none;border:none;cursor:pointer;">Coba lagi</button>
+      ${svgIcon("alert")} Gagal memuat paket. <button onclick="loadBookingPackages()">Coba lagi</button>
     </div>`;
   }
 }

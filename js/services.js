@@ -37,10 +37,8 @@ async function loadServices() {
     console.error("Error loading services:", error);
     grid.innerHTML = `
       <div class="error-state" style="grid-column:1/-1;">
-        ⚠️ Gagal memuat layanan. Pastikan file data/services.json tersedia.
-        <button onclick="loadServices()" style="margin-left:.5rem;color:var(--color-primary-dark);font-weight:600;background:none;border:none;cursor:pointer;">
-          Coba lagi
-        </button>
+        ${svgIcon("alert")} Gagal memuat layanan. Pastikan file data/services.json tersedia.
+        <button onclick="loadServices()">Coba lagi</button>
       </div>`;
   }
 }
@@ -68,7 +66,8 @@ function renderServices(services) {
   grid.innerHTML = services.map(service => `
     <article class="service-full-card" data-category="${service.category}" aria-label="${service.name}">
       <div class="service-card-thumb">
-        <img src="${service.image}" alt="${service.name}" loading="lazy" />
+        <img src="${service.image}" alt="${service.name}" loading="lazy"
+             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80';" />
       </div>
       <div class="service-card-body">
         <h4>${service.name}</h4>

@@ -46,15 +46,16 @@ Partify adalah website Event Organizer yang membantu pengguna merencanakan dan m
 ```
 partify/
 │
-├── index.html          ← Homepage
-├── services.html       ← Halaman Services
-├── packages.html       ← Halaman Packages + Comparison + Recommendation
-├── booking.html        ← Halaman Booking Form
-├── about.html          ← Halaman About Us
+├── index.html          ← Homepage (Hero, Services Preview, Packages Preview, Testimonials)
+├── services.html       ← Halaman Services (Dynamic from JSON + Category Filter)
+├── packages.html       ← Halaman Packages + Comparison Table + Budget Recommendation
+├── booking.html        ← Halaman Booking Form (Interactive with Live Calculation)
+├── about.html          ← Halaman About Us (Company Story, Mission/Vision, Team)
+├── contact.html        ← Halaman Contact (Contact Form, Info, Map, FAQ)
 │
 ├── css/
-│   ├── style.css       ← Design system, komponen, layout global
-│   ├── responsive.css  ← Media queries (1024, 768, 425, 375px)
+│   ├── style.css       ← Design system, komponen, layout global, About & Contact styles
+│   ├── responsive.css  ← Media queries (1024, 768, 425, 375px) + About & Contact responsive
 │   └── chatbot.css     ← Styling widget AI Chatbot
 │
 ├── js/
@@ -62,6 +63,7 @@ partify/
 │   ├── services.js     ← Services page: load JSON + category filter
 │   ├── packages.js     ← Packages page: load, comparison table, budget recommendation
 │   ├── booking.js      ← Booking form: package load, live calculation, validation, modal, LocalStorage
+│   ├── contact.js      ← Contact form validation + FAQ accordion functionality
 │   ├── validation.js   ← Form validation utilities (reusable)
 │   └── chatbot.js      ← AI chatbot widget + Langflow integration + fallback responses
 │
@@ -71,9 +73,10 @@ partify/
 │   └── testimonials.json ← Data 4 testimoni pelanggan
 │
 ├── assets/
-│   ├── images/         ← (Tambahkan foto/ilustrasi di sini)
-│   ├── icons/          ← (Ikon custom jika diperlukan)
-│   └── logo/           ← (File logo Partify)
+│   ├── Frederick.jpeg  ← Team photo
+│   ├── Regina.jpeg     ← Team photo
+│   ├── Sherish.jpeg    ← Team photo
+│   └── Logo partify.svg ← Partify logo
 │
 └── README.md
 ```
@@ -292,18 +295,24 @@ vercel --prod
 ### Functional Testing
 - [ ] Navbar sticky saat scroll
 - [ ] Hamburger menu buka/tutup di mobile
+- [ ] All pages load correctly (Home, Services, Packages, Booking, About, Contact)
 - [ ] Services filter berfungsi (All, Decoration, Food, Entertainment, dll.)
 - [ ] Packages card ter-load dari JSON
 - [ ] Budget recommendation menghasilkan paket yang benar
 - [ ] Comparison table ter-render lengkap
 - [ ] Booking form pre-select paket dari URL (`?package=sweet`)
 - [ ] Live price calculation berubah saat pilih paket/add-on
-- [ ] Form validation menampilkan error message yang tepat
+- [ ] Form validation menampilkan error message yang tepat (Booking & Contact)
 - [ ] Booking confirmation modal muncul setelah submit valid
 - [ ] Booking ID unik ter-generate
 - [ ] Download booking summary menghasilkan file .txt
 - [ ] Data booking tersimpan di LocalStorage
 - [ ] "Book Another" mereset form dengan benar
+- [ ] Contact form validation works correctly
+- [ ] Contact form success message displays after submission
+- [ ] FAQ accordion expands/collapses correctly
+- [ ] Google Maps embed loads on Contact page
+- [ ] Team photos load on About page
 - [ ] Chatbot terbuka/tertutup dengan tombol trigger
 - [ ] Quick prompts mengirim pesan
 - [ ] Typing indicator muncul saat AI "berpikir"

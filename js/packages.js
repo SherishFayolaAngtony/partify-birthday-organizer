@@ -33,7 +33,7 @@ async function loadPackages() {
     console.error("Error loading packages:", error);
     grid.innerHTML = `
       <div class="error-state" style="grid-column:1/-1;">
-        ⚠️ Gagal memuat paket. <button onclick="loadPackages()" style="color:var(--color-primary-dark);font-weight:600;background:none;border:none;cursor:pointer;">Coba lagi</button>
+        ${svgIcon("alert")} Gagal memuat paket. <button onclick="loadPackages()">Coba lagi</button>
       </div>`;
   }
 }
@@ -42,14 +42,14 @@ async function loadPackages() {
 function renderPackageCards(packages, container) {
   container.innerHTML = packages.map(pkg => `
     <div class="package-card ${pkg.badge === "Popular" ? "featured" : ""}" aria-label="${pkg.name}">
-      ${pkg.badge ? `<span class="package-badge"><span class="badge badge-popular">${pkg.badge} ⭐</span></span>` : ""}
+      ${pkg.badge ? `<span class="package-badge"><span class="badge badge-popular">${pkg.badge}</span></span>` : ""}
 
       <h3>${pkg.name}</h3>
       <div class="package-price">Rp${Number(pkg.price).toLocaleString("id-ID")}</div>
       <p class="package-price-label">/ event  •  ${pkg.serviceCount} layanan termasuk</p>
       <p class="package-desc">${pkg.description}</p>
       <p style="font-size:.82rem;color:var(--color-text-light);margin-bottom:.75rem;">
-        🎯 <em>${pkg.bestFor}</em>
+        <em>${pkg.bestFor}</em>
       </p>
 
       <ul class="package-features" aria-label="Fitur ${pkg.name}">
@@ -58,7 +58,7 @@ function renderPackageCards(packages, container) {
 
       <div class="package-actions">
         <a href="booking.html?package=${pkg.slug}" class="btn btn-primary btn-sm btn-block">
-          🎉 Book ${pkg.name}
+          Book ${pkg.name}
         </a>
       </div>
     </div>
@@ -85,7 +85,7 @@ function renderComparisonTable(packages) {
       return `
         <td ${isFeatured ? 'class="featured-col"' : ""}>
           ${isIncluded
-            ? `<span class="check">✅</span> <span style="font-size:.88rem;">${val}</span>`
+            ? `<span class="check">${svgIcon("check")}</span> <span style="font-size:.88rem;">${val}</span>`
             : `<span class="dash">—</span>`
           }
         </td>`;
@@ -105,8 +105,8 @@ function renderComparisonTable(packages) {
     </td>`).join("");
 
   tbody.innerHTML += `
-    <tr style="background:rgba(167,139,250,.05);">
-      <td><strong>💰 Harga</strong></td>
+    <tr style="background:var(--tint-primary);">
+      <td><strong>Harga</strong></td>
       ${priceCells}
     </tr>`;
 }
@@ -150,7 +150,7 @@ function initBudgetRecommendation() {
 
     if (!recommended) {
       // Fallback jika data belum ter-load
-      result.innerHTML = `<div class="error-state" style="display:inline-block;">Data paket belum tersedia, coba lagi.</div>`;
+      result.innerHTML = `<div class="error-state" style="display:inline-flex;">Data paket belum tersedia, coba lagi.</div>`;
       result.classList.add("visible");
       return;
     }
@@ -158,16 +158,16 @@ function initBudgetRecommendation() {
     // Render hasil rekomendasi
     result.innerHTML = `
       <div class="recommendation-result-card">
-        <div style="font-size:2.5rem;margin-bottom:.5rem;" aria-hidden="true">🎁</div>
-        <h4 style="color:var(--color-primary-dark);margin-bottom:.25rem;">${recommended.name}</h4>
-        <div style="font-size:1.3rem;font-weight:700;color:var(--color-primary-dark);margin-bottom:.5rem;">
+        <div class="result-icon">${svgIcon("gift")}</div>
+        <h4 style="color:var(--color-primary);margin-bottom:.25rem;">${recommended.name}</h4>
+        <div style="font-size:1.3rem;font-weight:700;color:var(--color-primary);margin-bottom:.5rem;">
           Rp${Number(recommended.price).toLocaleString("id-ID")}
         </div>
         <p style="font-size:.88rem;color:var(--color-text-light);margin-bottom:1rem;">
           ${recommended.description}
         </p>
         <a href="booking.html?package=${recommended.slug}" class="btn btn-primary btn-sm">
-          Book ${recommended.name} ✨
+          Book ${recommended.name}
         </a>
       </div>`;
     result.classList.add("visible");

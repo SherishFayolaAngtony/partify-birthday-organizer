@@ -3,22 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us – Partify Birthday EO</title>
-  <meta name="description" content="Kenali lebih dekat Partify – tim Event Organizer yang berdedikasi mewujudkan pesta ulang tahun impian Anda." />
+  <title>About Us – Partify</title>
+  <meta name="description" content="Kenali lebih dekat tentang Partify, tim profesional kami, dan misi kami untuk membuat setiap ulang tahun menjadi istimewa." />
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/responsive.css" />
   <link rel="stylesheet" href="css/chatbot.css" />
 </head>
 <body>
 
-<!-- NAVBAR -->
+<!-- ============================= NAVBAR ============================= -->
 <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
   <div class="container">
     <div class="navbar-inner">
-      <a href="index.html" class="navbar-logo"><span>🎉</span> Partify</a>
+      <a href="index.html" class="navbar-logo" aria-label="Partify Home">
+        <img src="assets/Logo partify.svg" alt="Partify" class="partify-logo-img" />
+        Partify
+      </a>
+
+      <!-- Desktop Nav -->
       <ul class="nav-links" role="list">
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
@@ -27,150 +36,234 @@
         <li><a href="about.html" class="active">About Us</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="booking.html" class="btn btn-primary btn-sm">Book Your Party 🎈</a>
+        <a href="booking.html" class="btn btn-primary btn-sm">
+          Book Your Party
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
       </div>
+
+      <!-- Hamburger -->
       <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
+
+    <!-- Mobile Nav -->
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
       <a href="index.html">Home</a>
       <a href="services.html">Services</a>
       <a href="packages.html">Packages</a>
       <a href="booking.html">Booking</a>
       <a href="about.html" class="active">About Us</a>
-      <a href="booking.html" class="btn btn-primary">Book Your Party 🎈</a>
+      <a href="booking.html" class="btn btn-primary">Book Your Party</a>
     </nav>
   </div>
 </nav>
 
 <main>
 
-<!-- PAGE HERO -->
-<section class="page-hero" aria-labelledby="aboutPageHeading">
+<!-- ============================= PAGE HEADER ============================= -->
+<section class="page-header" aria-labelledby="pageTitle">
   <div class="container">
-    <span class="section-tag">About Us</span>
-    <h1 id="aboutPageHeading">Tentang Partify</h1>
-    <p>Kami adalah tim Event Organizer yang berdedikasi menjadikan setiap ulang tahun momen yang tak terlupakan.</p>
+    <div class="page-header-content fade-in-up">
+      <span class="section-tag">About Us</span>
+      <h1 class="page-title" id="pageTitle">Celebrating Life's Special Moments Since 2020</h1>
+      <p class="page-subtitle">Kami adalah tim yang passionate dalam menciptakan kenangan indah melalui pesta ulang tahun yang tak terlupakan.</p>
+    </div>
   </div>
 </section>
 
-<!-- ABOUT STORY -->
+<!-- ============================= OUR STORY ============================= -->
 <section class="section" aria-labelledby="storyHeading">
   <div class="container">
-    <div class="about-grid">
-      <div class="about-visual" role="img" aria-label="Party celebration illustration">
-        <img
-          src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&q=80"
-          alt="Birthday party celebration"
-        />
-      </div>
-      <div class="about-content">
+    <div class="two-col-grid">
+      <div class="two-col-content">
         <span class="section-tag">Our Story</span>
-        <h2 id="storyHeading">Berawal dari Semangat Merayakan Kebahagiaan</h2>
-        <p>Partify lahir pada 2020 dari satu keyakinan sederhana: setiap ulang tahun pantas dirayakan dengan penuh kegembiraan, tanpa ribet dan tanpa stres.</p>
-        <p>Bermula dari tim kecil yang penuh semangat, kini Partify telah menyelenggarakan lebih dari 500 pesta ulang tahun di seluruh Indonesia, mulai dari pesta rumahan sederhana hingga acara besar yang meriah.</p>
-        <p>Kami percaya bahwa kebahagiaan bisa diciptakan oleh siapa saja, dengan budget berapa pun. Itulah mengapa kami menyediakan tiga pilihan paket yang fleksibel dan transparan.</p>
-        <div style="display:flex;gap:2rem;margin-top:1.5rem;flex-wrap:wrap;">
-          <div>
-            <span style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:700;color:var(--color-primary-dark);display:block;">500+</span>
-            <span style="font-size:.85rem;color:var(--color-text-light);">Events Organized</span>
-          </div>
-          <div>
-            <span style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:700;color:var(--color-primary-dark);display:block;">98%</span>
-            <span style="font-size:.85rem;color:var(--color-text-light);">Happy Clients</span>
-          </div>
-          <div>
-            <span style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:700;color:var(--color-primary-dark);display:block;">5★</span>
-            <span style="font-size:.85rem;color:var(--color-text-light);">Average Rating</span>
-          </div>
-        </div>
+        <h2 class="section-title" id="storyHeading">Dari Passion hingga Menjadi Pilihan Utama</h2>
+        <p>Partify lahir dari kecintaan kami terhadap perayaan dan keinginan untuk membuat setiap ulang tahun menjadi momen yang benar-benar istimewa. Didirikan pada tahun 2020, kami memulai perjalanan dengan satu misi sederhana: membuat perencanaan pesta menjadi mudah dan menyenangkan.</p>
+        <p>Yang dimulai sebagai tim kecil dengan passion besar, kini telah berkembang menjadi salah satu event organizer ulang tahun terpercaya di Jakarta. Dengan lebih dari <strong>500+ acara sukses</strong> dan <strong>98% kepuasan klien</strong>, kami terus berinovasi untuk memberikan pengalaman terbaik.</p>
+        <p>Setiap pesta yang kami tangani adalah cerminan dari komitmen kami untuk detail, kreativitas, dan pelayanan yang personal. Kami percaya bahwa tidak ada dua pesta yang sama, karena setiap orang istimewa dengan cara mereka sendiri.</p>
+      </div>
+      <div class="two-col-visual">
+        <img 
+          src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80" 
+          alt="Partify team celebrating with client" 
+          class="rounded-img"
+          onerror="this.style.display='none'"
+        />
       </div>
     </div>
   </div>
 </section>
 
-<!-- VALUES -->
-<section class="section" style="background:var(--color-bg-soft);" aria-labelledby="valuesHeading">
+<!-- ============================= MISSION & VISION ============================= -->
+<section class="section" style="background:var(--color-bg-soft);" aria-labelledby="missionHeading">
+  <div class="container">
+    <div class="mission-vision-grid">
+      <div class="mission-card">
+        <div class="mission-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <h3 id="missionHeading">Our Mission</h3>
+        <p>Mewujudkan pesta ulang tahun impian setiap klien dengan pelayanan profesional, kreatif, dan personal. Kami berkomitmen untuk menghadirkan pengalaman yang seamless dari tahap perencanaan hingga eksekusi, sehingga Anda dapat fokus menikmati momen berharga bersama orang-orang tersayang.</p>
+      </div>
+      <div class="mission-card">
+        <div class="mission-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Our Vision</h3>
+        <p>Menjadi pilihan pertama untuk perayaan ulang tahun di Indonesia, dikenal sebagai event organizer yang menghadirkan inovasi, kualitas, dan kepuasan pelanggan tertinggi. Kami ingin setiap orang dapat merayakan hari istimewa mereka dengan cara yang magical dan memorable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= OUR VALUES ============================= -->
+<section class="section" aria-labelledby="valuesHeading">
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Our Values</span>
-      <h2 class="section-title" id="valuesHeading">Nilai-nilai yang Menjadi Fondasi Kami</h2>
+      <h2 class="section-title" id="valuesHeading">Nilai-Nilai yang Kami Pegang</h2>
     </div>
     <div class="values-grid">
-      <div class="value-item">
-        <div class="value-icon">💜</div>
-        <h4>Passion & Love</h4>
-        <p>Setiap acara dikerjakan dengan sepenuh hati, karena kami mencintai apa yang kami lakukan.</p>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h4>Customer First</h4>
+        <p>Kepuasan dan kebahagiaan klien adalah prioritas utama kami. Setiap keputusan kami ambil dengan mempertimbangkan apa yang terbaik untuk Anda.</p>
       </div>
-      <div class="value-item">
-        <div class="value-icon">🤝</div>
-        <h4>Trust & Transparency</h4>
-        <p>Harga transparan, tidak ada biaya tersembunyi, dan komunikasi yang terbuka selalu.</p>
-      </div>
-      <div class="value-item">
-        <div class="value-icon">✨</div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+        </div>
         <h4>Creativity</h4>
-        <p>Setiap konsep pesta dirancang unik dan disesuaikan dengan visi dan karakter klien.</p>
+        <p>Kami selalu mencari cara baru dan kreatif untuk membuat setiap pesta unik dan berkesan. Tidak ada konsep yang terlalu besar atau kecil untuk kami wujudkan.</p>
       </div>
-      <div class="value-item">
-        <div class="value-icon">⚡</div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        </div>
         <h4>Excellence</h4>
-        <p>Standar kualitas tinggi diterapkan di setiap detail, dari persiapan hingga eksekusi.</p>
+        <p>Standar kualitas tinggi di setiap aspek pekerjaan kami, dari vendor pilihan hingga detail dekorasi terkecil. Kami tidak pernah berkompromi dengan kualitas.</p>
       </div>
-      <div class="value-item">
-        <div class="value-icon">🌱</div>
-        <h4>Care for People</h4>
-        <p>Kami peduli pada kepuasan klien, tim vendor, dan lingkungan sekitar kami.</p>
-      </div>
-      <div class="value-item">
-        <div class="value-icon">🎯</div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
         <h4>Reliability</h4>
-        <p>Tepat waktu, terorganisir, dan selalu memiliki rencana cadangan untuk setiap situasi.</p>
+        <p>Kami tepat waktu, terorganisir, dan dapat diandalkan. Ketika Anda mempercayai pesta Anda kepada kami, kami menjaga kepercayaan itu dengan sepenuh hati.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h4>Teamwork</h4>
+        <p>Kolaborasi yang solid dengan klien, vendor, dan tim internal kami memastikan hasil yang sempurna. Kami percaya pada kekuatan bekerja bersama.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg>
+        </div>
+        <h4>Joy</h4>
+        <p>Kami mencintai apa yang kami lakukan! Passion dan antusiasme kami tercermin dalam setiap pesta yang kami ciptakan.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TEAM -->
-<section class="section" aria-labelledby="teamHeading">
+<!-- ============================= MEET THE TEAM ============================= -->
+<section class="section" style="background:var(--color-bg-soft);" aria-labelledby="teamHeading">
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Our Team</span>
-      <h2 class="section-title" id="teamHeading">Tim di Balik Partify</h2>
-      <p class="section-subtitle">Orang-orang berdedikasi yang siap mewujudkan pesta impian Anda.</p>
+      <h2 class="section-title" id="teamHeading">Meet the People Behind the Magic</h2>
+      <p class="section-subtitle">Tim profesional kami siap mewujudkan pesta impian Anda dengan dedikasi penuh.</p>
     </div>
     <div class="team-grid">
       <div class="team-card">
-        <div class="team-avatar">
-          <img src="assets/Frederick.jpeg" alt="Frederick Jordy" />
+        <div class="team-photo">
+          <img src="assets/Regina.jpeg" alt="Regina Liando" onerror="this.src='https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80'" />
         </div>
-        <h4>Frederick Jordy</h4>
-        <p>Creative Director</p>
+        <div class="team-info">
+          <h4>Regina Liando</h4>
+          <span class="team-role">Founder & Creative Director</span>
+          <p>Visioner di balik Partify dengan pengalaman 7+ tahun di industri event. Regina membawa kreativitas dan passion untuk menciptakan setiap pesta yang memorable.</p>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram Regina"><svg class="icon" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" aria-label="LinkedIn Regina"><svg class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
       </div>
       <div class="team-card">
-        <div class="team-avatar">
-          <img src="assets/Regina.jpeg" alt="Regina Felicia Untarman" />
+        <div class="team-photo">
+          <img src="assets/Frederick.jpeg" alt="Frederick Liando" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80'" />
         </div>
-        <h4>Regina Felicia Untarman</h4>
-        <p>Co-Founder & Tech Lead</p>
+        <div class="team-info">
+          <h4>Frederick Liando</h4>
+          <span class="team-role">Operations Manager</span>
+          <p>Ahli dalam koordinasi dan logistik event, Frederick memastikan setiap detail berjalan sempurna dari perencanaan hingga eksekusi di hari H.</p>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram Frederick"><svg class="icon" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" aria-label="LinkedIn Frederick"><svg class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
       </div>
       <div class="team-card">
-        <div class="team-avatar">
-          <img src="assets/Sherish.jpeg" alt="Sherish Fayola Angtoni" />
+        <div class="team-photo">
+          <img src="assets/Sherish.jpeg" alt="Sherish Daeli" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80'" />
         </div>
-        <h4>Sherish Fayola Angtoni</h4>
-        <p>Event & Client Relations</p>
+        <div class="team-info">
+          <h4>Sherish Daeli</h4>
+          <span class="team-role">Lead Event Stylist</span>
+          <p>Dengan eye for detail yang luar biasa, Sherish bertanggung jawab atas konsep visual dan styling untuk setiap pesta yang kami handle.</p>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram Sherish"><svg class="icon" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" aria-label="LinkedIn Sherish"><svg class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="cta-section">
+<!-- ============================= STATS ============================= -->
+<section class="section" aria-labelledby="statsHeading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">By the Numbers</span>
+      <h2 class="section-title" id="statsHeading">Partify in Numbers</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Successful Events</div>
+        <p>Lebih dari 500 pesta ulang tahun yang telah kami wujudkan dengan sempurna.</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Client Satisfaction</div>
+        <p>Tingkat kepuasan klien yang menunjukkan komitmen kami terhadap kualitas.</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">50+</div>
+        <div class="stat-label">Trusted Vendors</div>
+        <p>Jaringan vendor terpilih untuk memastikan kualitas terbaik di setiap aspek.</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">4+</div>
+        <div class="stat-label">Years Experience</div>
+        <p>Pengalaman sejak 2020 dalam menghadirkan pesta yang tak terlupakan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CTA ============================= -->
+<section class="cta-section" aria-labelledby="ctaHeading">
   <div class="container" style="position:relative;z-index:1;">
-    <h2>Siap Merayakan Bersama Kami? 🎉</h2>
-    <p>Hubungi tim Partify dan wujudkan pesta ulang tahun impian Anda sekarang.</p>
+    <h2 id="ctaHeading">Ready to Create Your Dream Birthday?</h2>
+    <p>Bergabunglah dengan ratusan klien yang telah mempercayai Partify untuk mewujudkan pesta impian mereka.</p>
     <div class="cta-actions">
       <a href="booking.html" class="btn btn-white btn-lg">Start Planning Now</a>
       <a href="packages.html" class="btn btn-outline-white btn-lg">View Packages</a>
@@ -180,18 +273,29 @@
 
 </main>
 
-<!-- FOOTER -->
+<!-- ============================= FOOTER ============================= -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-logo"><span>🎉</span> Partify</div>
-        <p class="footer-desc">Event Organizer khusus ulang tahun. Kami wujudkan setiap momen menjadi kenangan indah.</p>
+        <div class="footer-logo">
+          <img src="assets/Logo partify.svg" alt="Partify" class="partify-logo-img partify-logo-footer-img" />
+          Partify
+        </div>
+        <p class="footer-desc">Event Organizer khusus ulang tahun. Kami wujudkan setiap momen perayaan menjadi kenangan indah yang tak terlupakan.</p>
         <div class="footer-social">
-          <a href="#" aria-label="Instagram">📸</a>
-          <a href="#" aria-label="Facebook">👍</a>
-          <a href="#" aria-label="TikTok">🎵</a>
-          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="Instagram">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          </a>
         </div>
       </div>
       <div>
@@ -217,45 +321,95 @@
       <div>
         <h4>Contact</h4>
         <div class="footer-contact">
-          <span>📍 Jl. Pesta Bahagia No. 1, Jakarta</span>
-          <span>📞 +62 812-3456-7890</span>
-          <span>✉️ hello@partify.id</span>
-          <span>⏰ Senin–Sabtu, 09.00–18.00</span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Jl. Pesta Bahagia No. 1, Jakarta
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +62 812-3456-7890
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            hello@partify.id
+          </span>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Senin–Sabtu, 09.00–18.00
+          </span>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <p>© 2026 Partify. All rights reserved.</p>
-      <p>Made with 💜 for every birthday celebration</p>
+      <p>Made with care for every birthday celebration</p>
     </div>
   </div>
 </footer>
 
-<!-- Chatbot -->
+<!-- ============================= AI CHATBOT ============================= -->
+<!-- Trigger Button -->
 <button class="chatbot-trigger" id="chatbotTrigger" aria-label="Open AI Party Assistant" aria-expanded="false">
-  🤖<span class="trigger-tooltip">Partify AI 🎉</span>
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+  <span class="trigger-tooltip">Partify AI</span>
+  <span class="trigger-badge" id="chatBadge" aria-hidden="true">1</span>
 </button>
+
+<!-- Chat Window -->
 <div class="chatbot-window" id="chatbotWindow" role="dialog" aria-modal="true" aria-label="Partify AI Party Assistant">
   <div class="chatbot-header">
-    <div class="chatbot-avatar">🎊</div>
+    <div class="chatbot-avatar">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+    </div>
     <div class="chatbot-header-info">
       <h4>Partify AI Party Assistant</h4>
-      <div class="chatbot-status"><span class="status-dot"></span><span>Online</span></div>
+      <div class="chatbot-status">
+        <span class="status-dot"></span>
+        <span>Online – siap membantu!</span>
+      </div>
     </div>
-    <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">✕</button>
+    <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
   </div>
-  <div class="chatbot-messages" id="chatbotMessages" role="log" aria-live="polite"></div>
+
+  <div class="chatbot-messages" id="chatbotMessages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
   <div class="quick-prompts" id="quickPromptsArea">
-    <button class="quick-prompt-btn" data-prompt="Rekomendasikan paket untuk saya">📦 Recommend a package</button>
-    <button class="quick-prompt-btn" data-prompt="Apa saja layanan yang tersedia di Partify?">🛎️ What services do you offer?</button>
+    <button class="quick-prompt-btn" data-prompt="Rekomendasikan paket untuk saya">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.73Z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg>
+      Recommend a package
+    </button>
+    <button class="quick-prompt-btn" data-prompt="Berikan ide tema ulang tahun">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C17.5 2 22 6.5 22 12s-4.5 10-10 10c-9.1 0-10-6.5-10-10 0-3.3 2.2-6.5 4.9-7.9C8.4 3.4 10 2 12 2Z"/></svg>
+      Birthday theme ideas
+    </button>
+    <button class="quick-prompt-btn" data-prompt="Hitung estimasi biaya saya">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+      Calculate my budget
+    </button>
+    <button class="quick-prompt-btn" data-prompt="Apa saja layanan yang tersedia di Partify?">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+      What services do you offer?
+    </button>
   </div>
+
   <div class="chatbot-input-area">
-    <textarea class="chatbot-input" id="chatbotInput" placeholder="Ketik pesan Anda..." rows="1" aria-label="Message input"></textarea>
-    <button class="chatbot-send" id="chatbotSend" aria-label="Send message" disabled>➤</button>
+    <textarea
+      class="chatbot-input"
+      id="chatbotInput"
+      placeholder="Ketik pesan Anda..."
+      rows="1"
+      aria-label="Message input"
+    ></textarea>
+    <button class="chatbot-send" id="chatbotSend" aria-label="Send message" disabled>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+    </button>
   </div>
-  <div class="chatbot-footer">Powered by <a href="#" rel="noopener">Langflow AI</a></div>
+  <div class="chatbot-footer">Powered by <a href="#" target="_blank" rel="noopener">Langflow AI</a></div>
 </div>
 
+<!-- JavaScript -->
 <script src="js/main.js"></script>
 <script src="js/chatbot.js"></script>
 </body>
